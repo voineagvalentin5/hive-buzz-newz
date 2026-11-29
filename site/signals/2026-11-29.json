@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Yemen: Saudi-led coalition strikes Ras Isa port as Houthis threaten Saudi Red Sea ports",
+    "signal": "The Saudi-led coalition strikes a Houthi-held fuel port",
+    "title": "Yemen strikes",
+    "description": "The coalition struck Yemen's Ras Isa port after telling civilians to leave, and the Houthis threatened Saudi Red Sea ports."
+  },
+  "economy": {
+    "headline": "Iran's rial breaks 3 million to the dollar as inflation climbs",
+    "signal": "Iran's rial passes 3 million to the dollar",
+    "title": "Iran rial",
+    "description": "The dollar traded above 3 million rials on Iran's open market for the first time, as the central bank put inflation at 85.8%."
+  },
+  "environment": {
+    "headline": "Peru and Ecuador: El Niño floods swamp Piura as Ecuador's toll since August reaches 34",
+    "signal": "Record rain floods Piura in northern Peru",
+    "title": "El Niño floods",
+    "description": "A record 143 mm of rain in 24 hours flooded Piura, and Ecuador says 34 people have died in El Niño-linked storms since late August."
+  },
+  "institutions": {
+    "headline": "Albania: 12 arrested after Independence Day clashes in Tirana",
+    "signal": "Arrests follow violent clashes in Tirana",
+    "title": "Tirana arrests",
+    "description": "Albanian police arrested 12 people and opened cases against 19 others after the Nov 28 anti-government protest turned violent."
+  }
+}
