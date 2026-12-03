@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Ukraine: Russian strikes hit Kyiv's opera house and a shopping centre, and Germany summons Russia's ambassador after its embassy is damaged",
+    "signal": "Deadly Russian daytime strikes on Kyiv",
+    "title": "Kyiv strikes",
+    "description": "At least four people were killed at a Kyiv shopping centre on Dec 3, a day after strikes damaged the National Opera and the German embassy's facade."
+  },
+  "economy": {
+    "headline": "Markets: Asian and European stocks rise as Nvidia slides after hours, and traders bet on a Fed rate hike next week",
+    "signal": "Stocks rise as traders bet on a Fed hike",
+    "title": "Markets",
+    "description": "Asian and European shares rose on Dec 3 while Nvidia slid after hours, and futures implied a 91.3% chance of a Fed rate hike next week."
+  },
+  "environment": {
+    "headline": "Gaza: a storm floods or damages tens of thousands of tents, and a five-year-old boy drowns",
+    "signal": "Storm floods tents across Gaza",
+    "title": "Gaza storm",
+    "description": "A five-year-old boy drowned, and counts of flooded or damaged tents range from more than 20,000 to more than 22,500."
+  },
+  "institutions": {
+    "headline": "Belgium: De Wever puts a new budget proposal to all five coalition parties, with Vooruit back at the table",
+    "signal": "Belgium's budget talks reach a make-or-break meeting",
+    "title": "Belgium budget",
+    "description": "De Wever put a new proposal to all five coalition parties on Dec 3, with Vooruit back at the table and no outcome reported yet."
+  }
+}
