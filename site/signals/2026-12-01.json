@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Hormuz: Iran's Guards say three tankers hit mines, and maritime monitors have logged none of the incidents",
+    "signal": "Iran claims tanker strikes in Hormuz",
+    "title": "Hormuz mine claims",
+    "description": "Iran's Revolutionary Guards say three tankers hit mines leaving the strait, but ABC News could not verify it and maritime monitors had logged none of the three."
+  },
+  "economy": {
+    "headline": "DR Congo's cobalt export halt stays in force, and prices jump",
+    "signal": "Congo's cobalt export halt lifts prices",
+    "title": "Cobalt halt",
+    "description": "DR Congo has no end date for its ban on cobalt exports, and a trade report puts three-month cobalt at about $44,300 a tonne, up 32%."
+  },
+  "environment": {
+    "headline": "Southern California: a powerful storm arrives, with evacuation orders for burn-scar areas",
+    "signal": "A major storm hits Southern California",
+    "title": "SoCal storm",
+    "description": "Evacuation orders took effect Monday night for burn-scar areas of Los Angeles as forecasters warned of life-threatening rain on Tuesday."
+  },
+  "institutions": {
+    "headline": "France: appeal court upholds Sarkozy's five-year sentence in the Libyan financing case, with no arrest warrant",
+    "signal": "Sarkozy's five-year sentence is upheld",
+    "title": "Sarkozy ruling",
+    "description": "The Paris appeal court kept his five-year prison term for criminal conspiracy, and his lawyers announced an appeal to the Court of Cassation, which suspends the term."
+  }
+}
