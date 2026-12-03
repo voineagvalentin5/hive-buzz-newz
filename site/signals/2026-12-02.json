@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Ukraine: Russian daytime strike on Kyiv on Dec 1 kills five, and a key Dnipro bridge at Cherkasy is hit",
+    "signal": "A deadly daytime Russian strike on Kyiv",
+    "title": "Kyiv strike",
+    "description": "Zelensky said five people were killed in Kyiv, and Russia also struck a major Dnipro bridge at Cherkasy, with injury counts differing between sources."
+  },
+  "economy": {
+    "headline": "Oil jumps nearly 5% on Dec 1 and edges higher on Dec 2 as Iran claims more tanker strikes",
+    "signal": "Oil jumps on Hormuz tanker claims",
+    "title": "Oil rally",
+    "description": "Brent settled at $94.79 on Dec 1, up 4.81%, and at $95.33 on Dec 2 as Iran claimed more tankers hit mines."
+  },
+  "environment": {
+    "headline": "Southern California: the storm leaves at least one death confirmed, a man presumed dead, and record rain in Ventura County",
+    "signal": "Record rain hits Ventura County",
+    "title": "SoCal storm toll",
+    "description": "A body was found in a submerged car and a 72-year-old man is presumed dead after a debris flow, with about 10 inches of rain in places."
+  },
+  "institutions": {
+    "headline": "France: Dec 1 pay strike draws fewer marchers than earlier days, and unions meet the prime minister again on Dec 11",
+    "signal": "France's pay strike draws fewer marchers",
+    "title": "France pay strike",
+    "description": "The Interior Ministry counted 48,000 marchers on Dec 1, against 146,000 on Nov 17, and unions meet the prime minister again on Dec 11."
+  }
+}
