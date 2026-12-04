@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Ukraine says it hit a major Russian explosives plant and the port of Temryuk with drones",
+    "signal": "Ukraine strikes deep inside Russia",
+    "title": "Ukraine strikes",
+    "description": "Ukraine said its drones hit the Sverdlov explosives plant in Dzerzhinsk and the port of Temryuk overnight into Dec 4, while Russia launched 71 drones at Ukraine."
+  },
+  "economy": {
+    "headline": "Markets: Asian stocks slide and South Korea's Kospi falls 5% after a report that OpenAI is missing revenue targets",
+    "signal": "Asian stocks slide on AI revenue worries",
+    "title": "Markets",
+    "description": "South Korea's Kospi fell 5% and Japan's Nikkei 2.7% on Dec 4 after a report that OpenAI's revenue is below its internal target."
+  },
+  "environment": {
+    "headline": "Canada: Carney says the 2030 climate targets will be missed as his major projects bill passes the House",
+    "signal": "Canada drops its 2030 climate goal",
+    "title": "Canada climate",
+    "description": "Carney said on Dec 3 that Canada will not meet its 2030 climate targets, as his bill to fast-track major projects passed the House."
+  },
+  "institutions": {
+    "headline": "Indonesia: at least 62 killed in riots in the Papua region since Tuesday, police say",
+    "signal": "Deadly riots in Indonesia's Papua region",
+    "title": "Papua riots",
+    "description": "Police said on Dec 4 that at least 62 people were killed and 69 injured in riots across Indonesia's Papua region since Tuesday."
+  }
+}
