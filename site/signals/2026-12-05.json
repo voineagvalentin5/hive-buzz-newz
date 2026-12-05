@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Ukraine: Russian missile and drone attack kills four, with impacts in Kyiv and Kaniv, Zelensky says",
+    "signal": "Deadly Russian strikes on Ukraine",
+    "title": "Ukraine attacks",
+    "description": "Zelensky said Russia fired 123 drones, 25 cruise missiles and ballistic missiles overnight into Dec 5, killing four, with impacts in Kyiv and Kaniv."
+  },
+  "economy": {
+    "headline": "Wall Street falls and Nvidia drops nearly 8% on a report it will miss a quarterly filing deadline",
+    "signal": "Nvidia leads a Wall Street sell-off",
+    "title": "Markets",
+    "description": "The S&P 500 fell 1.47% and the Nasdaq 2.37% on Dec 4 as Nvidia dropped 7.81% on a report it would miss its quarterly filing deadline."
+  },
+  "institutions": {
+    "headline": "Italy: grassroots unions' 24-hour general strike disrupts trains, flights and local transport",
+    "signal": "General strike in Italy",
+    "title": "Italy strike",
+    "description": "Grassroots unions held a 24-hour general strike across Italy on Dec 4, halting trains outside guaranteed time slots and disrupting flights."
+  },
+  "health": {
+    "headline": "Ebola: Africa CDC says the outbreak has passed 12,500 confirmed cases, with active spread now only in DR Congo",
+    "signal": "Ebola cases pass 12,500",
+    "title": "Ebola",
+    "description": "Africa CDC said on Dec 3 that confirmed cases reached 12,515 with 6,166 deaths, and that only DR Congo still has active transmission."
+  }
+}
