@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Ukraine: Russian attacks kill at least 12 on Saturday, and a guided-bomb raid on Zaporizhzhia injures 23",
+    "signal": "Deadly Russian attacks across Ukraine",
+    "title": "Ukraine attacks",
+    "description": "Russian attacks on Dec 5 killed at least 12 people across Ukraine, and a guided-bomb raid on Zaporizhzhia that evening injured at least 23, including four children."
+  },
+  "economy": {
+    "headline": "Hormuz: Iran's Guards say five tankers were struck by explosions and fires, as UK maritime agency reports tankers hit off the UAE",
+    "signal": "Tankers hit near Hormuz",
+    "title": "Shipping",
+    "description": "Iran's Guards said five tankers were struck by explosions and fires on Dec 5, a claim not independently verified, as UKMTO reported tankers hit off Fujairah."
+  },
+  "environment": {
+    "headline": "Portugal: flash floods sweep cars through streets on São Miguel in the Azores",
+    "signal": "Flash floods in the Azores",
+    "title": "Azores floods",
+    "description": "Heavy rain caused flash floods on São Miguel, sweeping cars through Lagoa, with at least five people hurt according to the local mayor."
+  },
+  "institutions": {
+    "headline": "France: riot police clash with cost-of-living protesters at the Angers Christmas market, and 15 are arrested",
+    "signal": "Protest clashes in France",
+    "title": "France unrest",
+    "description": "Riot police clashed with a banned cost-of-living protest at the Angers Christmas market on Dec 5, and the prefecture said 15 people were arrested."
+  }
+}
