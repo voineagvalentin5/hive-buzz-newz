@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Ukraine: Russian guided bombs on Izium kill two women on Monday morning, and children are among the injured",
+    "signal": "Deadly Russian bombing in Ukraine",
+    "title": "Ukraine attacks",
+    "description": "Russian guided bombs hit homes in Izium on the morning of Dec 7, killing two women and injuring several people, including children."
+  },
+  "economy": {
+    "headline": "Gulf of Oman: US aircraft disable an LPG carrier trying to run the Iran blockade, as more tankers are hit off the UAE",
+    "signal": "Blockade strike and tanker attacks",
+    "title": "Shipping",
+    "description": "A US aircraft disabled the gas carrier Fogas on Dec 6 as it tried to evade the Iran blockade, and Seatrade Maritime counts five ships hit off the UAE from Dec 4 to 6."
+  },
+  "environment": {
+    "headline": "Ecuador: a landslide kills five children from one family as El Niño rains bring floods",
+    "signal": "Deadly landslide in Ecuador",
+    "title": "Ecuador rains",
+    "description": "A landslide buried a family home in Santo Domingo de los Tsáchilas province, killing five children, as El Niño rains also caused deadly flooding in Manabí."
+  },
+  "institutions": {
+    "headline": "Israel: Eisenkot tells President Herzog he has formed a government, less than three hours before his mandate ran out",
+    "signal": "New Israeli government announced",
+    "title": "Israel politics",
+    "description": "Gadi Eisenkot told President Herzog on Dec 6 he had formed a government, for now a minority coalition with 47 of 120 seats that must win a Knesset vote."
+  }
+}
