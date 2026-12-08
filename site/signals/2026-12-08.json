@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Qatar accuses Iran of attacking its LNG tanker Umm Salal and calls it a dangerous escalation",
+    "signal": "Qatari gas tanker hit in the Gulf",
+    "title": "Gulf tankers",
+    "description": "Qatar says Iran targeted its LNG tanker Umm Salal, which was hit and damaged while crossing the Gulf on Dec 7 with no crew injured, and calls it a dangerous escalation."
+  },
+  "economy": {
+    "headline": "Markets: Wall Street falls 1% on Nvidia and Tesla losses, then Asian shares mostly rise as the Fed meeting begins",
+    "signal": "US stocks fall before the Fed meeting",
+    "title": "Markets",
+    "description": "The S&P 500 fell 1% on Dec 7 as Nvidia and Tesla dropped, Asian shares mostly rose on Dec 8, and the Federal Reserve began a two-day meeting."
+  },
+  "environment": {
+    "headline": "Ecuador: rescuers search for at least 10 people missing after El Niño floods hit San Vicente",
+    "signal": "Floods leave people missing in Ecuador",
+    "title": "Ecuador rains",
+    "description": "Rescuers in San Vicente, Manabí province, were searching on Dec 7 for 10 to 12 people missing after floods and mudslides, local authorities say."
+  },
+  "institutions": {
+    "headline": "US: the Pentagon drafts orders to halt Ukraine support and start pulling troops from Europe if the government shuts down",
+    "signal": "Shutdown plans at the Pentagon",
+    "title": "US funding",
+    "description": "A drafted Pentagon directive would suspend US European Command support to Ukraine and begin moving some troops out of Europe if federal funding lapses after Friday."
+  }
+}
