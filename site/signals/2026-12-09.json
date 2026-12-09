@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Saudi Arabia: a Houthi attack damages Riyadh's Kingdom Tower and injures 13 people",
+    "signal": "Houthi attack hits a Riyadh skyscraper",
+    "title": "Riyadh attack",
+    "description": "A Houthi attack on Tuesday night damaged the Kingdom Tower in Riyadh and injured 13 people, Saudi authorities say, after the Houthis warned people to leave the tower."
+  },
+  "economy": {
+    "headline": "Markets: Wall Street rebounds ahead of the Fed decision, then Asian chip stocks fall",
+    "signal": "Markets wait for a Fed rate rise",
+    "title": "Markets",
+    "description": "US stocks rose on Dec 8, Asian chip stocks fell on Dec 9, and markets expect the Federal Reserve to raise rates by a quarter point on Wednesday."
+  },
+  "environment": {
+    "headline": "Ecuador: El Niño rains have now killed 47 people since late August",
+    "signal": "El Niño rains keep killing in Ecuador",
+    "title": "Ecuador rains",
+    "description": "Ecuador says El Niño rains have killed 47 people and affected more than 180,000 since Aug 29."
+  },
+  "institutions": {
+    "headline": "Germany: the AfD's Ulrich Siegmund becomes premier of Saxony-Anhalt, the first far-right state leader since World War Two",
+    "signal": "Far right takes a German state",
+    "title": "Germany",
+    "description": "The AfD’s Ulrich Siegmund was elected premier of Saxony-Anhalt on Dec 8 with 44 votes, the first far-right state leader in Germany since World War Two."
+  }
+}
