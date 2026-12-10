@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Ukraine: Russian attacks kill five and injure 60 over the past day, including a strike on a Chernihiv shopping mall",
+    "signal": "Russian strikes hit a Chernihiv shopping centre",
+    "title": "Ukraine",
+    "description": "Russian attacks killed five people and injured at least 60 across Ukraine on Dec 9-10, local authorities say, including a strike on a shopping centre in Chernihiv."
+  },
+  "economy": {
+    "headline": "US: the Federal Reserve raises interest rates to 4%-4.25% and signals more increases in 2027",
+    "signal": "The Fed raises rates again",
+    "title": "US rates",
+    "description": "The Federal Reserve raised its key rate to between 4% and 4.25% on Dec 9 and signalled more increases in 2027, despite President Trump's calls for cuts."
+  },
+  "environment": {
+    "headline": "Climate: November 2026 is the first month on record more than 2°C warmer than pre-industrial times",
+    "signal": "A month passes 2°C of warming",
+    "title": "Climate",
+    "description": "The EU's Copernicus service says November 2026 was 2.05°C above the pre-industrial average for the month, the first month on record above 2°C."
+  },
+  "institutions": {
+    "headline": "Israel: the Knesset votes on Thursday on Gadi Eisenkot's minority government after a deal with United Torah Judaism",
+    "signal": "Israel votes on a new government",
+    "title": "Israel",
+    "description": "Israel's parliament votes on Dec 10 on Gadi Eisenkot's minority government, which would replace Benjamin Netanyahu as prime minister if it wins."
+  }
+}
