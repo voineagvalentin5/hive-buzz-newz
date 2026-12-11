@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Ukraine: a Russian missile barrage hits Kyiv's Southern Bridge and power plants, and a separate car explosion kills four in central Kyiv",
+    "signal": "Russian missiles hit Kyiv's bridge and power plants",
+    "title": "Ukraine",
+    "description": "Russia fired 28 missiles and more than 150 drones at 12 Ukrainian regions overnight into Dec 11, hitting Kyiv's Southern Bridge and power plants, Zelensky said."
+  },
+  "economy": {
+    "headline": "Oil falls nearly 5% to its lowest since August after the House Iran vote and Netanyahu's ouster",
+    "signal": "Oil drops to its lowest since August",
+    "title": "Oil",
+    "description": "Brent and WTI fell close to 5% on Dec 11 after the US House voted to curb the Iran war and Netanyahu lost power in Israel."
+  },
+  "environment": {
+    "headline": "Maldives: Cyclone Kaani makes landfall as the country declares a state of national disaster",
+    "signal": "A cyclone hits the Maldives",
+    "title": "Maldives",
+    "description": "Cyclone Kaani made landfall south of Malé on Dec 11 after the Maldives declared a state of national disaster, and more than 4,240 people moved to shelters."
+  },
+  "institutions": {
+    "headline": "Israel: Gadi Eisenkot becomes prime minister after his minority government wins a 58-50 confidence vote, ousting Netanyahu",
+    "signal": "Israel gets a new prime minister",
+    "title": "Israel",
+    "description": "The Knesset backed Gadi Eisenkot's minority government 58-50 on Dec 10, ending Benjamin Netanyahu's time as prime minister."
+  }
+}
