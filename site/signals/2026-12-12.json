@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Ukraine: two Russian strikes on buses in Zaporizhzhia kill 27 people, including a child",
+    "signal": "27 killed in strikes on buses",
+    "title": "Zaporizhzhia bus strikes",
+    "description": "Two Russian strikes on public buses in Zaporizhzhia on Dec 11 killed 27 people, as Trump announced holiday ceasefires for later in the month."
+  },
+  "economy": {
+    "headline": "Oil settles 6% lower on Friday, with Brent at $84.77, as hopes grow of de-escalation in the Iran war",
+    "signal": "Brent down 6% to $84.77",
+    "title": "Oil slides",
+    "description": "Oil fell sharply on Friday as hopes grew that the Iran war may ease, while Wall Street ended a losing week mixed."
+  },
+  "environment": {
+    "headline": "Paraguay: the death toll from the storm that hit Asunción rises to 13",
+    "signal": "13 dead after storm",
+    "title": "Paraguay storm",
+    "description": "The toll from the storm that hit Asunción and central Paraguay rose to 13, with the Paraguay River above 6 metres."
+  },
+  "institutions": {
+    "headline": "Belgium: PM De Wever goes to the king to offer his government's resignation after four days of budget talks fail",
+    "signal": "Government resignation offered",
+    "title": "Belgium crisis",
+    "description": "Belgium's prime minister went to King Philippe to offer his government's resignation after budget talks collapsed."
+  }
+}
