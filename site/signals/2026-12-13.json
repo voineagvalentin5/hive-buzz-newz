@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Yemen and Saudi Arabia: the Houthis claim five attacks on Saudi targets, as Houthi health officials say coalition strikes killed 72 people",
+    "signal": "Five attacks claimed, 72 killed in Yemen",
+    "title": "Yemen-Saudi fighting",
+    "description": "The Houthis claimed attacks on Saudi oil, gas and port sites, while Houthi health officials said coalition air strikes killed 72 people in Yemen in 24 hours."
+  },
+  "economy": {
+    "headline": "Canada and India conclude negotiations on a free trade deal during Modi's visit",
+    "signal": "Trade deal talks concluded",
+    "title": "Canada-India trade",
+    "description": "Canada and India finished negotiating a trade agreement during Modi's visit, aiming for signing in 2027."
+  },
+  "environment": {
+    "headline": "Ecuador: El Niño rains have now killed 60 people since late August",
+    "signal": "60 dead since August",
+    "title": "Ecuador floods",
+    "description": "El Niño rains in Ecuador have now killed 60 people since late August, after a lightning death in Guayas on Dec 12."
+  },
+  "institutions": {
+    "headline": "Belgium: the government falls as King Philippe accepts Bart De Wever's resignation over the budget deadlock",
+    "signal": "Resignation accepted",
+    "title": "Belgium government falls",
+    "description": "King Philippe accepted Prime Minister De Wever's resignation after budget talks failed, leaving a caretaker government."
+  }
+}
