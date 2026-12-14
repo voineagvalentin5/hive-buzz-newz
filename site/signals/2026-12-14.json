@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Kuwait: air defences respond to drone attacks as Iran's Guards claim a strike on a US drone centre at Ali Al Salem air base",
+    "signal": "Drone attacks on a US base claimed",
+    "title": "Iran-Kuwait strikes",
+    "description": "Kuwait's air defences responded to drone attacks as Iran's Revolutionary Guards claimed a strike on a US drone centre at Ali Al Salem air base."
+  },
+  "economy": {
+    "headline": "Markets: Asian and European stocks rise and oil edges up at the start of a week of central bank decisions",
+    "signal": "Stocks and oil up before rate decisions",
+    "title": "Markets before central banks",
+    "description": "Asian and European stocks rose and oil edged higher at the start of a week of central bank decisions."
+  },
+  "environment": {
+    "headline": "China: an earthquake in Gansu province kills at least 61 people as rescuers work in freezing weather",
+    "signal": "At least 61 killed in Gansu",
+    "title": "China earthquake",
+    "description": "An earthquake in Gansu province killed at least 61 people, and rescuers are searching for people believed to be trapped."
+  },
+  "institutions": {
+    "headline": "France: the National Assembly rejects two no-confidence motions on the social security budget, and Lecornu uses Article 49.3 again",
+    "signal": "Two no-confidence motions rejected",
+    "title": "France budget vote",
+    "description": "The National Assembly rejected two no-confidence motions on the social security budget after Lecornu used Article 49.3 again."
+  }
+}
