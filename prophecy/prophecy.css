@@ -1,34 +1,100 @@
-/* Prophecy Temperature page */
-.prophecy-main{padding-top:28px;padding-bottom:8px}
-.prophecy-main .prophecy-title{margin:8px 0 20px;font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:.03em;text-transform:uppercase}
-.prophecy-rule,.prophecy-scale{max-width:900px}
-.prophecy-rule{padding:14px 18px;border-left:3px solid var(--gold2);background:rgba(224,165,38,.06);border-radius:0 10px 10px 0}
-.prophecy-scale{color:var(--tx);font-size:.95rem}
-.prophecy-table-wrap{margin:22px 0}
-.prophecy-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid #2a2b2f;border-radius:12px;font-size:.93rem}
-.prophecy-table th{text-align:left;color:var(--gold);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;padding:12px 12px;border-bottom:1px solid #3a3424;vertical-align:bottom}
-.prophecy-table td{padding:12px;border-bottom:1px solid #26272b;vertical-align:top;overflow-wrap:anywhere}
-.prophecy-table tbody tr:last-child td{border-bottom:0}
-.prophecy-table td:nth-child(1),.prophecy-table th:nth-child(1){color:var(--gold);font-weight:700;width:3em;white-space:nowrap}
-.prophecy-table td:nth-child(2){width:24%}
-.prophecy-table td:nth-child(4){color:#ffd788;font-weight:700;white-space:normal;width:12%}
-.prophecy-table td:nth-child(5){color:var(--mut)}
-.prophecy-overall{margin:26px 0 18px;padding:16px 18px;border:1px solid rgba(224,165,38,.45);border-radius:12px;background:rgba(224,165,38,.07)}
-.prophecy-overall strong{color:#ffd788;font-size:1.15rem}
-.prophecy-verse{font-style:italic;max-width:900px}
-.prophecy-disclosure{margin-top:26px;padding-top:14px;border-top:1px solid #2a2b2f;color:var(--mut);font-size:.88rem}
-.prophecy-page footer .days{padding-top:4px}
+/* Prophecy Temperature — redesign preview */
+@font-face{font-family:"Newsreader";src:url("/prophecy/fonts/newsreader-var.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url("/prophecy/fonts/newsreader-italic-var.woff2") format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:"Inter";src:url("/prophecy/fonts/inter-var.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 
-/* Narrow screens: each row becomes a stacked card, no sideways scrolling */
+.prophecy-page .prophecy-main{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums;padding-top:26px;padding-bottom:8px;--slate:#1b2230;--slate2:#222b3b;--line:#2f3a4d;--teal:#7fb3ad;--teal-dim:#4f7f7a;--indigo:#9aa3d6;--gold-soft:#e9c77a}
+.prophecy-main p{margin:0}
+
+/* Hero */
+.phero{position:relative;border:1px solid var(--line);border-radius:16px;padding:22px 26px 20px;background:linear-gradient(160deg,#1a2130 0%,#151a24 55%,#14161b 100%);box-shadow:inset 0 1px 0 rgba(233,199,122,.12)}
+.phero-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px}
+.prophecy-main .prophecy-title{margin:0;border:0;padding:0;font-family:"Newsreader",Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(2rem,4.4vw,3rem);letter-spacing:.01em;color:#f3ecdc}
+.phero-badge{padding:5px 11px;border:1px solid rgba(127,179,173,.45);border-radius:99px;background:rgba(127,179,173,.08);color:#b9d6d2;font-size:.78rem;letter-spacing:.01em}
+.phero-body{display:flex;flex-wrap:wrap;align-items:center;gap:18px 34px;margin-top:18px}
+.phero-score{display:flex;align-items:baseline;gap:4px;color:#cfc8b8;font-family:"Newsreader",Georgia,serif}
+.phero-score strong{font-size:clamp(3.6rem,8vw,5.4rem);line-height:.95;font-weight:500;color:#f1d38e;letter-spacing:-.02em}
+.phero-score span{font-size:1.25rem}
+.phero-index{flex:1 1 320px;min-width:0}
+.phero-index-label{color:var(--gold-soft);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.phero-bar{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;margin-top:9px}
+.phero-bar .seg{position:relative;height:12px;border-radius:3px;background:#2a3140;overflow:hidden}
+.phero-bar .seg.on{background:linear-gradient(90deg,#6aa39c,#c9a85a)}
+.phero-bar .seg.part::before{content:"";position:absolute;inset:0 auto 0 0;width:var(--fill);background:linear-gradient(90deg,#6aa39c,#a9a36f)}
+.phero-bar-ends{display:flex;justify-content:space-between;margin-top:4px;color:var(--mut);font-size:.72rem}
+.phero-sub{margin-top:8px!important;color:#bdb7aa;font-size:.92rem}
+.phero-overall{margin-top:18px!important;padding-top:14px;border-top:1px solid rgba(255,255,255,.07);color:var(--tx);font-size:.95rem}
+
+/* Ground rule + legend */
+.prule{margin-top:22px;padding:16px 20px;border:1px solid rgba(154,163,214,.38);border-radius:12px;background:rgba(154,163,214,.07)}
+.prophecy-rule{line-height:1.6}
+.prophecy-rule strong{color:#d9dcf2}
+.prophecy-scale{margin-top:12px!important;color:#c9c4b8;font-size:.92rem}
+.scale-legend{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 0;padding:0}
+.scale-legend li{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid rgba(255,255,255,.07);border-radius:9px;background:rgba(0,0,0,.18);min-width:0}
+.legend-val{flex:0 0 auto;display:inline-grid;place-items:center;min-width:36px;height:28px;padding:0 6px;border-radius:6px;background:rgba(127,179,173,.16);color:#bfe0db;font-weight:700;font-size:.9rem}
+.scale-legend li:nth-child(2) .legend-val{background:rgba(154,163,214,.18);color:#cdd1ee}
+.scale-legend li:nth-child(3) .legend-val{background:rgba(224,165,38,.16);color:#f1d38e}
+.legend-label{font-size:.85rem;color:var(--tx);min-width:0}
+
+/* Filters and sort */
+.prophecy-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px;margin-top:26px}
+.prophecy-controls[hidden]{display:none}
+.pill-row{display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+.pill,.sort-toggle button{font:500 .84rem/1.2 "Inter",system-ui,sans-serif;color:#d8d3c7;background:#1a1d24;border:1px solid #343a46;border-radius:99px;padding:8px 13px;cursor:pointer;min-height:36px}
+.pill:hover,.sort-toggle button:hover{border-color:rgba(224,165,38,.6);color:#f3ecdc}
+.pill[aria-pressed="true"],.sort-toggle button[aria-pressed="true"]{background:rgba(127,179,173,.18);border-color:#7fb3ad;color:#d9f0ec}
+.pill:focus-visible,.sort-toggle button:focus-visible,.gloss:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.sort-toggle{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.sort-label{color:var(--mut);font-size:.84rem;margin-right:2px}
+.filter-status{flex-basis:100%;color:var(--mut);font-size:.82rem;min-height:1em}
+.filter-status:empty{display:none}
+
+/* Passage cards */
+.pcard-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.pcard{display:flex;flex-direction:column;gap:12px;min-width:0;padding:18px 18px 16px;border:1px solid #2a2e37;border-radius:14px;background:var(--card)}
+.pcard[hidden]{display:none}
+.pcard-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.pcard-ref{margin:0;font-family:"Inter",system-ui,sans-serif;font-weight:700;font-size:1.05rem;line-height:1.3;color:#f0ebdf;min-width:0;overflow-wrap:anywhere}
+.pcard-n{display:inline-grid;place-items:center;min-width:24px;height:24px;margin-right:8px;border-radius:6px;background:rgba(224,165,38,.12);color:var(--gold);font-size:.78rem;font-weight:700;vertical-align:1px}
+.pcard-score{flex:0 0 118px;display:flex;flex-direction:column;align-items:flex-end;gap:5px;text-align:right}
+.pcard-num{font-weight:700;font-size:1.35rem;line-height:1;color:#f1d38e}
+.pcard-num small{font-size:.75rem;font-weight:500;color:var(--mut)}
+.pcard-bar{display:block;width:100%;height:4px;border-radius:99px;background:#2a3140;overflow:hidden}
+.pcard-bar span{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#6aa39c,#c9a85a)}
+.pcard-qual{display:inline-block;padding:2px 8px;border:1px solid rgba(154,163,214,.45);border-radius:99px;color:#cdd1ee;font-size:.7rem;line-height:1.35;text-align:right}
+.pcard-quote{margin:0;padding:4px 0 4px 14px;border-left:3px solid rgba(224,165,38,.55)}
+.pcard-quote p{font-family:"Newsreader",Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;font-size:1.12rem;line-height:1.5;color:#ece5d6}
+.pcard-quote cite{display:block;margin-top:4px;font-style:normal;font-size:.72rem;letter-spacing:.06em;color:var(--mut)}
+.pcard-kicker{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.pcard-lens{margin-top:-8px!important;font-size:.95rem;line-height:1.55}
+.pcard-caution{display:flex;gap:10px;margin-top:auto;padding:11px 13px;border:1px solid rgba(255,255,255,.06);border-radius:10px;background:#1f2229;color:#cfcac0;font-size:.88rem;line-height:1.5}
+.pcard-caution-icon{flex:0 0 auto;margin-top:2px;color:#9aa3d6}
+.pcard-caution-label{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#a9afd0;margin-bottom:2px!important}
+
+/* Glossary tooltips */
+.gloss-wrap{position:relative;display:inline}
+.gloss{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:help;text-decoration:underline dotted;text-decoration-color:#9aa3d6;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.gloss:hover,.gloss[aria-expanded="true"]{color:#dfe2f5}
+.gloss-tip{display:none;position:absolute;left:0;top:calc(100% + 8px);z-index:30;width:min(300px,calc(100vw - 48px));padding:10px 12px;border:1px solid #3b4256;border-radius:9px;background:#12151c;color:#e3dfd5;font-family:"Inter",system-ui,sans-serif;font-size:.82rem;font-style:normal;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.45);text-align:left;white-space:normal;pointer-events:none}
+.gloss-tip strong{display:block;margin-bottom:3px;color:#cdd1ee;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+.gloss-wrap:hover .gloss-tip,.gloss-wrap:focus-within .gloss-tip,.gloss-wrap.open .gloss-tip{display:block}
+.gloss-wrap.tip-right .gloss-tip{left:auto;right:0}
+
+/* Pull quote + disclosure */
+.prophecy-pullquote{margin:56px auto 40px;max-width:680px;text-align:center}
+.prophecy-pullquote blockquote{margin:0}
+.prophecy-pullquote blockquote p{font-family:"Newsreader",Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.35;color:#f1d38e}
+.prophecy-pullquote figcaption{margin-top:10px;color:var(--mut);font-size:.9rem}
+.prophecy-pullquote-note{margin-top:16px!important;color:#c9c4b8;font-size:.95rem}
+.prophecy-disclosure{margin-top:26px;padding-top:14px;border-top:1px solid #2a2b2f;color:var(--mut);font-size:.88rem}
+
 @media (max-width:760px){
-  .prophecy-table,.prophecy-table tbody,.prophecy-table tr,.prophecy-table td{display:block;width:auto!important}
-  .prophecy-table{background:transparent;border:0}
-  .prophecy-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-  .prophecy-table tbody tr{background:var(--card);border:1px solid #2a2b2f;border-radius:12px;padding:12px 14px;margin:0 0 12px}
-  .prophecy-table td{padding:6px 0;border-bottom:0}
-  .prophecy-table td:nth-child(1){font-size:1.05rem;padding-bottom:2px}
-  .prophecy-table td:nth-child(1)::before{content:"# ";color:var(--mut);font-weight:400}
-  .prophecy-table td:nth-child(2){font-weight:600;padding-bottom:8px;border-bottom:1px solid #26272b}
-  .prophecy-table td:nth-child(n+3){margin-top:8px}
-  .prophecy-table td:nth-child(n+3)::before{content:attr(data-label);display:block;color:var(--gold);font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+  .pcard-grid{grid-template-columns:minmax(0,1fr)}
+  .phero{padding:18px 16px 16px}
+  .prule{padding:14px 14px}
+  .scale-legend{grid-template-columns:minmax(0,1fr)}
+  .pcard{padding:16px 14px 14px}
+  .pcard-score{flex-basis:104px}
+  .prophecy-controls{align-items:flex-start}
 }
