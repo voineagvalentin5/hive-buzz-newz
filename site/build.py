@@ -103,7 +103,7 @@ def render(d, nav):
     <details class="dash-panel news-panel" id="stories"><summary class="panel-summary"><h2>Today's stories</h2></summary><div class="news-body"><p class="legend"><span class="badge confirmed">Confirmed</span> reported by established outlets · <span class="badge developing">Developing</span> details still emerging</p>{"".join(out)}</div></details>
     <details class="dash-panel news-panel rumor-panel" id="rumors"><summary class="panel-summary"><h2>Hive Rumors</h2></summary><div class="news-body"><p class="legend">Unverified claims seen online. Listed for transparency, not as fact, and updated as Confirmed or Debunked.</p><div class="grid">{rum}</div></div></details>
     <details class="dash-panel news-panel" id="watch"><summary class="panel-summary"><h2>What to watch</h2></summary><div class="news-body"><ul class="cal">{cal}</ul></div></details>
-    </main><footer class="wrap">{nav}<p>Hive Buzz Newz · codex-hive.com</p></footer></body></html>'''
+    </main><footer class="wrap">{nav}<p>Hive Buzz Newz · codex-hive.com</p><p class="prophecy-link"><a href="/prophecy/">Prophecy Temperature</a></p></footer></body></html>'''
     if "<!-- chl-bc -->" not in page or 'aria-label="Breadcrumb"' not in page:
         raise SystemExit("edition page is missing the Codex Hive Labs breadcrumb nav")
     return page

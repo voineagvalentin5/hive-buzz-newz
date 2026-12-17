@@ -73,3 +73,6 @@ footer{color:var(--mut);font-size:.85rem;padding:40px 20px}
   .bc--deep .bc__item--module{flex-shrink:0}
   .bc--deeper .bc__item--module{display:none}
 }
+
+/* Prophecy Temperature link on the homepage footer */
+.prophecy-link{margin:10px 0 0;font-size:.85rem}.prophecy-link a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(224,165,38,.45)}.prophecy-link a:hover{color:#ffd36b}
