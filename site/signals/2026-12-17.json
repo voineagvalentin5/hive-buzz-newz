@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Iran: security chief Rezaei says operations to break the US naval blockade have begun and that Hormuz stays shut until the US accepts seven conditions",
+    "signal": "Iran moves to break the blockade",
+    "title": "Iran blockade push",
+    "description": "Iran's security chief Mohsen Rezaei said operations to break the US naval blockade had begun and that Hormuz stays shut until the US accepts seven conditions."
+  },
+  "economy": {
+    "headline": "Markets: Wall Street rebounds on Wednesday after Tuesday's slide, and oil jumps after attacks on tankers",
+    "signal": "Stocks rebound and oil jumps",
+    "title": "Stocks and oil up",
+    "description": "Wall Street rebounded on Wednesday after Tuesday's eight-month low, and Brent rose 3.62% after attacks on tankers in the Gulf."
+  },
+  "environment": {
+    "headline": "India: the death toll in the West Bengal coal mine accident rises to 18, with about 40 workers still missing",
+    "signal": "18 dead in West Bengal mine",
+    "title": "India mine accident",
+    "description": "The death toll in the West Bengal coal mine accident rose to 18, and about 40 workers are still missing."
+  },
+  "institutions": {
+    "headline": "France: the Assembly rejects four left-wing no-confidence motions, and Lecornu then uses the last two Article 49.3s on the 2027 budgets",
+    "signal": "Four motions rejected, last 49.3s used",
+    "title": "France budget endgame",
+    "description": "The Assembly rejected four left-wing no-confidence motions, and Lecornu then used the last two Article 49.3s, with final adoption expected Friday."
+  }
+}
