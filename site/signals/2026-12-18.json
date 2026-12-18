@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Iran: maritime security sources say Iran hit at least eight oil tankers in 24 hours, the largest single-day tally since the war began",
+    "signal": "Iran hits at least 8 tankers in 24h",
+    "title": "Record daily tanker strikes",
+    "description": "Maritime security sources said Iran struck at least eight oil tankers across the Middle East in 24 hours, the largest single-day tally since the war began."
+  },
+  "economy": {
+    "headline": "Markets: oil jumps 4% to near $90 for Brent after Middle East tanker attacks, while Wall Street surges as Nvidia rallies nearly 12%",
+    "signal": "Oil jumps 4%, Wall Street surges",
+    "title": "Oil nears $90, tech rallies",
+    "description": "Brent crude jumped 4.04% to $89.66 after Middle East tanker attacks, while the S&P 500 rose 3.2% as Nvidia rallied nearly 12%."
+  },
+  "environment": {
+    "headline": "Peru: heavy rain linked to El Nino triggers a mudslide in the Andean region of Huancavelica, killing at least 13 people",
+    "signal": "13 killed in Peru Andes mudslide",
+    "title": "Deadly Peru mudslide",
+    "description": "Heavy rain linked to El Nino triggered a mudslide in Peru's Huancavelica region, killing at least 13 people and leaving four missing."
+  },
+  "institutions": {
+    "headline": "US: Congress overrides President Trump's veto of the Epstein files bill, enacting it into law",
+    "signal": "Congress overrides Epstein veto",
+    "title": "US Epstein veto override",
+    "description": "Both chambers of the US Congress overwhelmingly overrode President Trump's veto of the Epstein files bill, enacting it into law."
+  }
+}
