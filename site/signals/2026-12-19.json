@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Ukraine: drone strike hits Crimean Bridge rail span, temporarily halting train traffic",
+    "signal": "Ukraine hits Crimean Bridge rail",
+    "title": "Crimean Bridge rail span struck",
+    "description": "Ukrainian drones struck the Crimean Bridge rail span overnight, temporarily halting train traffic before services resumed with no critical damage reported."
+  },
+  "economy": {
+    "headline": "Markets: Wall Street rallies for a third straight day as S&P 500 posts best three-day run since April 2025",
+    "signal": "S&P 500 up 1.5% in 3-day rally",
+    "title": "Wall Street extends 3-day rally",
+    "description": "US stocks rose for a third straight session on Friday, with the S&P 500 up 1.5% and the Nasdaq up 1.9% on stronger corporate earnings."
+  },
+  "environment": {
+    "headline": "Latin America: El Niño landslide toll in Peru rises to 21 as Ecuador floods kill at least 11",
+    "signal": "El Niño kills 32 in Peru, Ecuador",
+    "title": "El Niño floods and landslides",
+    "description": "Peru's Huancavelica landslide toll reached 21, flooding in western Ecuador killed at least 11, and floods in Paraguay displaced over 30,000 households."
+  },
+  "institutions": {
+    "headline": "France: parliament definitively adopts the 2027 budgets after Lecornu's government survives 14 no-confidence motions",
+    "signal": "France adopts 2027 budgets",
+    "title": "France passes 2027 budgets",
+    "description": "Prime Minister Sébastien Lecornu survived four final no-confidence motions on Friday, adopting France's 2027 state and social security budgets."
+  }
+}
