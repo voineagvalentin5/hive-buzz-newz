@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Iran & Hormuz: Iran widens attacks to ship-to-ship oil transfers beyond the Gulf, threatening crude exports",
+    "signal": "Iran widens tanker attacks beyond Hormuz",
+    "title": "Iran targets ship-to-ship oil transfers",
+    "description": "Iran's IRGC stepped up action against ship-to-ship crude transfers beyond the Strait of Hormuz, threatening Gulf oil exports."
+  },
+  "economy": {
+    "headline": "Markets: crude oil posts biggest weekly gain in two months as Iran and Houthi attacks widen beyond Hormuz",
+    "signal": "Oil jumps 5%+ in biggest weekly gain",
+    "title": "Crude oil posts two-month high weekly gain",
+    "description": "Crude prices climbed more than 5% on the week, with Brent settling at $90.02 a barrel as Iran and Houthi attacks widened."
+  },
+  "environment": {
+    "headline": "Turkey: magnitude 5.7 earthquake strikes eastern Van province, injuring five",
+    "signal": "M5.7 quake hits eastern Turkey's Van",
+    "title": "Earthquake injures five in eastern Turkey",
+    "description": "A magnitude 5.7 earthquake struck Van province's Muradiye district early Sunday, injuring five people and damaging buildings amid 39 aftershocks."
+  },
+  "institutions": {
+    "headline": "France: 662 arrested as 73,000 join pre-Christmas cost-of-living protests under city-centre bans",
+    "signal": "662 arrested in France's Dec 19 protests",
+    "title": "73,000 join France's pre-Christmas protests",
+    "description": "Police deployed 70,000 officers, barred city-centre marches and made 662 arrests as 73,000 protested the cost of living across France."
+  }
+}
