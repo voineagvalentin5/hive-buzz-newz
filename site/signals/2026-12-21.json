@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Sudan: drone attack on Nyala market and football pitch kills at least 43, MSF says, as UN condemns camp strikes",
+    "signal": "Drone strike kills at least 43 in Nyala",
+    "title": "Deadly drone attack hits Nyala market and pitch",
+    "description": "MSF-supported teams reported at least 43 killed, including 10 children, and more than 150 wounded in a Dec 19 drone attack in South Darfur."
+  },
+  "economy": {
+    "headline": "Markets: oil rises above $90 a barrel in early Monday trading on Middle East tanker and port attacks",
+    "signal": "Brent crude tops $90 on Gulf attacks",
+    "title": "Oil climbs above $90 on Middle East strikes",
+    "description": "Brent futures rose to $90.50 and US WTI climbed to $81.19 in early Monday trading after projectiles hit two ships in Hormuz and Saudi Arabia's Jazan port."
+  },
+  "environment": {
+    "headline": "Ecuador: El Niño rains kill 19 in coastal town of San Vicente as national storm death toll reaches 75",
+    "signal": "Ecuador El Niño toll hits 75 nationwide",
+    "title": "El Niño rains kill 19 in coastal Ecuador town",
+    "description": "Recovery teams found 10 more bodies in mudslide-hit San Vicente as Ecuador's risk agency reported 75 deaths and over 300,000 affected nationwide since August."
+  },
+  "institutions": {
+    "headline": "United States: Senate unanimously passes AI chip export-control bills amid Nvidia scandal, sending measure to House",
+    "signal": "US Senate unanimously passes AI chip curbs",
+    "title": "Senate approves tighter AI chip export controls",
+    "description": "The US Senate passed chip export-control legislation aimed at curbing Chinese access to advanced AI compute, sending the measure to the House."
+  }
+}
