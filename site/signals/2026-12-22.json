@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Iran & Hormuz: Strait of Hormuz ship attacks hit new weekly record of at least 13 vessels, BBC Verify reports",
+    "signal": "Hormuz ship attacks hit weekly record",
+    "title": "Strait of Hormuz attacks reach weekly high",
+    "description": "BBC Verify analysis of UKMTO data recorded at least 13 vessels attacked between Dec 14 and Dec 20, the highest weekly total since the war began."
+  },
+  "economy": {
+    "headline": "Markets: Brent crude rises above $91 a barrel on Tuesday as Hormuz ship attacks offset higher Saudi exports",
+    "signal": "Brent crude tops $91 on shipping risks",
+    "title": "Oil climbs above $91 as Gulf attacks persist",
+    "description": "Brent futures rose 1.13% to $91.63 a barrel and US WTI reached $82.44 on Tuesday as Hormuz shipping risks outweighed higher Saudi exports."
+  },
+  "environment": {
+    "headline": "Indonesia: Mount Semeru erupts three times in East Java with ash column up to 1.2 km and pyroclastic flow",
+    "signal": "Mount Semeru erupts three times in Java",
+    "title": "East Java volcano sends ash 1.2 km high",
+    "description": "Mount Semeru erupted three times on Dec 21 with ash columns reaching 1.2 km above the summit and an 800-meter pyroclastic flow."
+  },
+  "institutions": {
+    "headline": "United Nations: Security Council recommends Guyanese diplomat Catherine Pollard as two-month caretaker chief amid deadlock",
+    "signal": "UN Security Council backs caretaker chief",
+    "title": "UN turns to caretaker leader amid deadlock",
+    "description": "After 11 deadlocked voting rounds, the Security Council recommended Catherine Pollard to serve as interim UN chief from Jan 1 to Feb 28."
+  }
+}
