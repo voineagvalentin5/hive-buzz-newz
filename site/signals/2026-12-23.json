@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Ukraine & Russia: Russian air barrage kills at least 10 to 14 in Ukraine hours before Christmas ceasefire as Kyiv sends waves of drones into Russia",
+    "signal": "Pre-truce missile barrage",
+    "title": "Heavy strikes hit Ukraine before ceasefire",
+    "description": "Overnight Russian missile and drone attacks killed at least 10 to 14 people in Ukraine hours before a scheduled 48-hour holiday ceasefire, while Russia reported intercepting 852 Ukrainian drones."
+  },
+  "economy": {
+    "headline": "Markets: oil prices pull back from near-three-week highs after Trump says no immediate plan on Iran",
+    "signal": "Crude pulls back",
+    "title": "Oil eases on Trump's Iran remarks",
+    "description": "Brent crude fell 1.7% to $92.29 a barrel and WTI slipped 1.4% to $83.15 after President Trump said Washington has no immediate plan for new military action against Iran."
+  },
+  "environment": {
+    "headline": "Peru: second deadly El Niño mudslide in a week kills at least 23 to 31 in southern Andes",
+    "signal": "Andes mudslide",
+    "title": "El Niño rains trigger deadly Peru slide",
+    "description": "Heavy El Niño rainfall triggered a mudslide in southern Peru's Puno region that swept vehicles off a highway and killed at least 23 to 31 people, the country's second deadly slide in a week."
+  },
+  "institutions": {
+    "headline": "Spain: PP's Cayetana Álvarez de Toledo elected Congress speaker with 186 votes as right takes control of governing board",
+    "signal": "Right takes Congress board",
+    "title": "PP and Vox control Spain's lower house",
+    "description": "Cayetana Álvarez de Toledo won the speakership with 186 votes from the PP, Vox and UPN, returning control of Congress's governing board to the right for the first time in seven and a half years."
+  }
+}
