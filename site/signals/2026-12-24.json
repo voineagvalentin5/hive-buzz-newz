@@ -1,0 +1,26 @@
+{
+  "conflict": {
+    "headline": "Ukraine & Russia: Two-day Christmas ceasefire takes effect as Zelenskyy and European allies urge two-week extension",
+    "signal": "48-hour holiday truce",
+    "title": "Christmas ceasefire begins in Ukraine",
+    "description": "A US-brokered 48-hour ceasefire took effect between Russia and Ukraine after deadly pre-truce strikes, as Zelenskyy and European allies urged extending it into January."
+  },
+  "economy": {
+    "headline": "China & United States: Washington and Beijing extend trade truce by six months through July 10, 2027",
+    "signal": "Tariffs frozen to July",
+    "title": "US and China extend trade truce",
+    "description": "Washington and Beijing agreed to extend their trade truce by six months through July 10, 2027, lifting European stocks on Christmas Eve even as oil settled more than 3% lower."
+  },
+  "environment": {
+    "headline": "Peru & South America: Southern Peru landslide death toll jumps to at least 54 with 60 missing amid record El Niño floods",
+    "signal": "Puno toll climbs to 54",
+    "title": "Peru El Niño landslide deaths surge",
+    "description": "Regional authorities in southern Peru raised the death toll from Monday's El Niño-linked landslide to at least 54 with 60 missing as torrential rains hit Bolivia and Paraguay."
+  },
+  "institutions": {
+    "headline": "Japan: Parliament enacts law cutting 31 lower house seats in largest postwar reduction",
+    "signal": "Largest postwar seat cut",
+    "title": "Japan cuts 31 lower house seats",
+    "description": "Japan's upper house voted 145-99 to cut 31 proportional representation seats from the 465-member House of Representatives as an 80-day extraordinary Diet session ended."
+  }
+}
